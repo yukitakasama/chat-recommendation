@@ -5,7 +5,7 @@
   "description": "Windows x64 local chat analysis desktop application",
   "main": "./out/main/index.js",
   "author": "ChatInsight",
-  "license": "UNLICENSED",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "postinstall": "node scripts/install-electron.cjs && electron-builder install-app-deps",
     "dev": "electron-vite dev",

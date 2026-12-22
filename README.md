@@ -87,3 +87,7 @@ ELECTRON_MIRROR=https://npmmirror.com/mirrors/electron/ bun run dist
 ## 发布注意
 
 当前仓库不包含 Windows 代码签名证书。未签名构建在部分设备上会触发 SmartScreen 未知发布者提示。正式分发前应补充代码签名、干净虚拟机验收与真实 QQ 脱敏样本回归。
+
+## 许可证
+
+[Yukitakasama Public License 1.0（YKPL-1.0）](https://github.com/yukitakasama/yukitakasama-public-license/blob/main/LICENSE)，以中文正式文本为准。此前版本的 package.json 标注为 UNLICENSED，未授予开源许可；当前及后续版本按 YKPL 1.0 发布。见 [LICENSE](LICENSE) 和 [NOTICE](NOTICE)。
